@@ -1,0 +1,11 @@
+import { createRoot } from 'react-dom/client'
+import '@fontsource-variable/inter/wght.css'
+import '@fontsource-variable/noto-sans-thai/wght.css'
+import 'katex/dist/katex.min.css'
+import './styles.css'
+import './workspace.css'
+import './responsive.css'
+import App from './App'
+
+createRoot(document.getElementById('root')!).render(<App />)
+
